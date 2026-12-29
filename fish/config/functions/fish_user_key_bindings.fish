@@ -588,5 +588,5 @@ function fish_user_key_bindings
     bind \ex bind_fdz_vim_ink
 
     # Move \ee to \ex
-    bind \ex edit_command_buffer
+    # bind \ex edit_command_buffer
 end
